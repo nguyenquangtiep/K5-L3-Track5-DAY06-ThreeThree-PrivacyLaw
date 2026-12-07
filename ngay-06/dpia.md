@@ -72,7 +72,7 @@
 
 <!-- Một trong: CHAP_NHAN · CHAP_NHAN_CO_DIEU_KIEN · DUNG -->
 
-- Điều kiện kèm theo (nếu có): **DỪNG ngay phần `P3` (dùng SafeScore cho kỷ luật tự động) và `P4` (nhà cung cấp FaceCheck lưu ảnh 90 ngày/huấn luyện mô hình)**; chỉ được phép triển khai phần cốt lõi (`P1`, `P2`, `P5`) sau khi hoàn thành đủ 6 điều kiện bắt buộc trước ngày go-live:
+- Điều kiện kèm theo (nếu có): **DỪNG toàn bộ mục đích P3 (xét thưởng tháng và kỷ luật tài xế dựa trên SafeScore) và P4 (FaceCheck lưu ảnh 90 ngày và sử dụng ảnh để cải thiện mô hình)** do không có cơ sở pháp lý phù hợp. Chỉ xem xét triển khai P1, P2 và P5 sau khi hoàn thành đầy đủ 6 điều kiện bắt buộc trước ngày go-live:
   1. **Tắt và gỡ bỏ module SDK phân tích bên thứ ba** đang thu thừa `danh_ba_dien_thoai` và `danh_sach_ung_dung`, xóa dữ liệu đã lỡ thu.
   2. **Ký lại DPA với FaceCheck Pte. Ltd.**: cấm sử dụng ảnh/vector để cải thiện mô hình, buộc xóa ảnh đầu vào trong 24 giờ (nếu từ chối phải đổi nhà cung cấp), và ràng buộc nghĩa vụ báo sự cố trong 24 giờ.
   3. **Sửa thiết kế thu thập để đảm bảo tính cần thiết:** chỉ gửi `anh_cccd` lần đầu tuyển dụng; giảm quét mặt sang định kỳ/theo dấu hiệu bất thường thay vì ép mọi ca; SafeScore chỉ ghi GPS/cảm biến khi đang chạy chuyến; bỏ hộp thoại ép đồng ý gắn với quyền nhận chuyến và bổ sung kênh khiếu nại có con người rà soát.

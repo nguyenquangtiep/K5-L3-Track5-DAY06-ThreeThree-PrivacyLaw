@@ -10,14 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-<<<<<<< HEAD
-| 1 | phamtuan2xx3-alt | | | Cơ sở pháp lý, sự đồng ý, quyền chủ thể, k-ẩn danh |
-| 2 | uscalurn | | | DPIA FaceCheck và SafeScore |
-| 3 | nguyenquangtiep | | | Capstone DPIA, Charter, báo cáo và tích hợp |
-=======
 | 1 | @uscalurn | | | Hoàn thành ba chu trình: cơ sở pháp lý, đánh giá đồng ý, bản đồ mục đích và quyền chủ thể, k-ẩn danh; kiểm tra và bàn giao kết quả cho nhóm. |
-| 2 | | | | |
->>>>>>> 9be82aa (feat: complete privacy law cycles and update team information)
+| 2 | @phamtuan2xx3-alt | | | DPIA FaceCheck và SafeScore |
+| 3 | @nguyenquangtiep | | | Capstone DPIA, Charter, báo cáo và tích hợp |
 
 ## Vai trong ba chu trình và Lab 6
 
@@ -44,3 +39,14 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Việc đã làm: Phụ trách ba chu trình thực hành, sử dụng Codex hỗ trợ phân tích cơ sở pháp lý, đánh giá sự đồng ý, xây dựng bản đồ mục đích và khái quát dữ liệu. Kết quả kiểm tra bài 12 dòng đạt k = 3 và bài mở rộng 300 chuyến đạt k = 5, l = 2.
 
 - Điều học được: Đạt k-ẩn danh không đồng nghĩa với bảo vệ hoàn toàn dữ liệu cá nhân. Một nhóm đạt k = 3 nhưng l = 1 vẫn có thể làm lộ thuộc tính nhạy cảm. Vì vậy, cần kết hợp đánh giá k-anonymity và l-diversity trước khi công bố dữ liệu.
+
+### @nguyenquangtiep
+
+- Việc đã làm: Hoàn thiện DPIA Capstone, kế thừa Charter Ngày 2–5, bổ sung chính sách bảo vệ dữ liệu cá nhân Ngày 6, tổng hợp báo cáo và kiểm tra tích hợp bài làm của nhóm.
+- Điều học được: Mỗi mục đích xử lý dữ liệu cần có cơ sở pháp lý riêng. DPIA giúp xác định dữ liệu thu thừa, rủi ro đối với chủ thể và các biện pháp cần thực hiện trước khi triển khai.
+
+### @phamtuan2xx3-alt
+
+- Việc đã làm: Hoàn thiện DPIA cho FaceCheck và SafeScore, xây dựng luồng dữ liệu, xác định mục đích và cơ sở pháp lý, đánh giá 8 rủi ro và đề xuất biện pháp giảm thiểu. Xác định 2 trường dữ liệu thu thừa, 3 chặng cần rà soát về chuyển dữ liệu ra nước ngoài và đề xuất chấp nhận có điều kiện, đồng thời dừng P3 và P4 do không có cơ sở pháp lý.
+
+- Điều học được: DPIA không chỉ đánh giá nguy cơ lộ lọt dữ liệu mà còn xem xét tính cần thiết, tính cân xứng, cơ sở pháp lý và ảnh hưởng đối với chủ thể dữ liệu. Không được triển khai hoạt động thiếu cơ sở pháp lý dù hệ thống đáp ứng yêu cầu kỹ thuật.
