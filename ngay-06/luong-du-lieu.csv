@@ -1,2 +1,11 @@
 buoc,tu,den,truong,vi_tri_den,ben_nhan,ghi_chu
-A1,app_tai_xe,kho_tai_xe,thoi_diem_quet,VN,CASECO,"Ví dụ: sửa, thêm trường, rồi viết tiếp các mũi tên còn lại"
+A1,app_tai_xe,facecheck_sg,tai_xe_id;anh_khuon_mat;anh_cccd,NUOC_NGOAI,BEN_XU_LY,"Chặng ra nước ngoài #1 (Singapore): API nhận diện FaceCheck Pte. Ltd. đầu mỗi ca"
+A2,facecheck_sg,kho_tai_xe,tai_xe_id;vector_khuon_mat;ket_qua_khop,VN,CASECO,"FaceCheck trả về vector sinh trắc học và kết quả khớp lưu tại TP.HCM"
+A3,app_tai_xe,kho_tai_xe,tai_xe_id;anh_khuon_mat;thoi_diem_quet,VN,CASECO,"App đẩy ảnh khuôn mặt đầu ca và thời điểm quét vào kho tài xế tại TP.HCM (chưa có thời hạn lưu)"
+A4,kho_tai_xe,he_thong_tai_khoan,tai_xe_id;ket_qua_khop;thoi_diem_quet,VN,CASECO,"Không khớp 2 lần liên tiếp kích hoạt tạm khóa tài khoản tự động"
+B1,app_tai_xe,kho_tai_xe,tai_xe_id;toa_do_gps;toc_do;gia_toc,VN,CASECO,"Đẩy mỗi 5 phút khi app mở kể cả lúc không chở khách (GPS/tốc độ mỗi giây, gia tốc 50 lần/giây; chưa có thời hạn lưu)"
+B2,kho_tai_xe,mo_hinh_safescore,tai_xe_id;toa_do_gps;toc_do;gia_toc,VN,CASECO,"Đầu vào mô hình SafeScore tính điểm an toàn hằng tuần"
+B3,mo_hinh_safescore,he_thong_xep_chuyen,tai_xe_id;diem_an_toan;muc_uu_tien,VN,CASECO,"Quyết định tự động mức ưu tiên xếp chuyến từ điểm an toàn, ảnh hưởng thu nhập tài xế"
+B4,mo_hinh_safescore,bp_thuong_ky_luat,tai_xe_id;diem_an_toan,VN,CASECO,"Bộ phận Thưởng và kỷ luật tài xế xem điểm để xét thưởng tháng và kỷ luật"
+C1,kho_tai_xe,sao_luu_sg,tai_xe_id;anh_khuon_mat;vector_khuon_mat;anh_cccd;ket_qua_khop;thoi_diem_quet;toa_do_gps;toc_do;gia_toc;diem_an_toan,NUOC_NGOAI,BEN_XU_LY,"Chặng ra nước ngoài #2 (Singapore): sao lưu hằng đêm kho tài xế lên đám mây vùng Singapore"
+C2,app_tai_xe,sdk_phan_tich,tai_xe_id;danh_ba_dien_thoai;danh_sach_ung_dung,NUOC_NGOAI,BEN_THU_BA,"Chặng ra nước ngoài #3 (chưa rõ vị trí máy chủ lưu trữ, tạm xếp NUOC_NGOAI theo nguyên tắc thận trọng): SDK phân tích bên thứ ba bật mặc định, thu thừa danh bạ và danh sách ứng dụng"
