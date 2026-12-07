@@ -1,9 +1,9 @@
 ma,hoat_dong,ket_luan,co_so,nguyen_tac,ly_do
-H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",,,,
-H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,,,,
-H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",,,,
-H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,,,,
-H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,,,,
-H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",,,,
-H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",,,,
-H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,,,,
+H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",DUOC,THOA_THUAN,DUNG_MUC_DICH;TOI_THIEU,"Theo điểm d khoản 1 Điều 19 Luật 91/2025/QH15, CaseCo có thể dùng điểm đón và trả khách cung cấp trong phạm vi cần để ghép xe và tính đúng cước theo thỏa thuận đặt chuyến."
+H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,KHONG,KHONG_CO,DUNG_MUC_DICH;TRACH_NHIEM,"Dùng lại điểm đón và trả trong lịch sử chuyến để chọn ưu đãi là mục đích riêng với đặt xe ở H1, nên phải có đồng ý riêng theo Điều 9 Luật 91/2025/QH15 và khoản 1 Điều 13 Nghị định 91/2020/NĐ-CP trước khi gửi SMS quảng cáo."
+H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",KHONG,KHONG_CO,DUNG_MUC_DICH;TOI_THIEU;TRACH_NHIEM,"Ô bật sẵn vi phạm khoản 3 Điều 6 Nghị định 356/2025/NĐ-CP và việc khách cấp quyền cho ứng dụng không thay thế căn cứ xử lý riêng đối với số điện thoại của người có tên trong danh bạ theo Điều 9 và khoản 1 Điều 11 Luật 91/2025/QH15."
+H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,DUOC,CO_QUAN_NHA_NUOC,DUNG_MUC_DICH;TOI_THIEU;AN_TOAN;TRACH_NHIEM,"Theo điểm c khoản 1 Điều 19 và điểm đ khoản 1 Điều 17 Luật 91/2025/QH15, CaseCo chỉ cung cấp hành trình chuyến được yêu cầu qua kênh an toàn sau khi xác minh văn bản, thẩm quyền và phạm vi."
+H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,KHONG,KHONG_CO,DUNG_MUC_DICH;TOI_THIEU;TRACH_NHIEM,"Bán lịch sử chuyến còn nhận diện được để định phí bảo hiểm nằm ngoài mục đích đặt xe và bị cấm theo khoản 6 Điều 7 Luật 91/2025/QH15, trừ khi luật có quy định khác mà tình huống này chưa chứng minh."
+H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",KHONG,KHONG_CO,DUNG_MUC_DICH;TOI_THIEU;LUU_CO_THOI_HAN;AN_TOAN,"Lý do “phòng khi cần” không xác lập mục đích cụ thể hay thời hạn phù hợp theo khoản 2 và 3 Điều 3 Luật 91/2025/QH15, nên phải xóa khi mục đích kết thúc theo điểm b khoản 1 Điều 14 và áp dụng điểm c khoản 2 Điều 25 nếu là quan hệ lao động."
+H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",DUOC,LUAT_KHAC,DUNG_MUC_DICH;TOI_THIEU;AN_TOAN,"Dùng được số chuyến theo quận để điều phối nếu không thể xác định hoặc giúp xác định cá nhân theo khoản 1 và 11 Điều 2 Luật 91/2025/QH15, với bước tổng hợp đầu vào từ nguồn được phép xử lý theo khoản 3 Điều 11 và tuân thủ khoản 6 Điều 14 khi khử nhận dạng."
+H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,DUOC,BAO_VE_TINH_MANG,DUNG_MUC_DICH;TOI_THIEU;AN_TOAN;TRACH_NHIEM,"Theo điểm a khoản 1 Điều 19 Luật 91/2025/QH15, khi SOS báo tình huống cấp bách CaseCo có thể gửi vị trí cần thiết cho người thân được chỉ định trong thời gian ứng cứu và phải chứng minh điều kiện áp dụng."

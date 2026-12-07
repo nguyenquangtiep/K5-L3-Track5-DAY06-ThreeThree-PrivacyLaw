@@ -4,7 +4,7 @@
   "k": 3,
   "l": 1,
   "cot": {
-    "tuoi": "giu",
+    "tuoi": { "khoang": 10 },
     "quan": "giu",
     "gioi_tinh": "giu"
   },
