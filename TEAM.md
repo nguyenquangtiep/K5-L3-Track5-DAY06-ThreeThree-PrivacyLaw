@@ -10,9 +10,14 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
+<<<<<<< HEAD
 | 1 | phamtuan2xx3-alt | | | Cơ sở pháp lý, sự đồng ý, quyền chủ thể, k-ẩn danh |
 | 2 | uscalurn | | | DPIA FaceCheck và SafeScore |
 | 3 | nguyenquangtiep | | | Capstone DPIA, Charter, báo cáo và tích hợp |
+=======
+| 1 | @uscalurn | | | Hoàn thành ba chu trình: cơ sở pháp lý, đánh giá đồng ý, bản đồ mục đích và quyền chủ thể, k-ẩn danh; kiểm tra và bàn giao kết quả cho nhóm. |
+| 2 | | | | |
+>>>>>>> 9be82aa (feat: complete privacy law cycles and update team information)
 
 ## Vai trong ba chu trình và Lab 6
 
@@ -33,3 +38,9 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm:
 - Điều học được:
+
+### @uscalurn
+
+- Việc đã làm: Phụ trách ba chu trình thực hành, sử dụng Codex hỗ trợ phân tích cơ sở pháp lý, đánh giá sự đồng ý, xây dựng bản đồ mục đích và khái quát dữ liệu. Kết quả kiểm tra bài 12 dòng đạt k = 3 và bài mở rộng 300 chuyến đạt k = 5, l = 2.
+
+- Điều học được: Đạt k-ẩn danh không đồng nghĩa với bảo vệ hoàn toàn dữ liệu cá nhân. Một nhóm đạt k = 3 nhưng l = 1 vẫn có thể làm lộ thuộc tính nhạy cảm. Vì vậy, cần kết hợp đánh giá k-anonymity và l-diversity trước khi công bố dữ liệu.
