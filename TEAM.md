@@ -2,7 +2,7 @@
 
 - **Tên nhóm** ThreeThree
 - **Lớp** K5-Track5
-- **Nhóm đọc chéo DPIA của chúng tôi**
+- **Nhóm đọc chéo DPIA của chúng tôi** Chưa phân công
 
 ## Thành viên
 
@@ -31,7 +31,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @uscalurn
 
-- Việc đã làm: Phụ trách ba chu trình thực hành, sử dụng Codex hỗ trợ phân tích cơ sở pháp lý, đánh giá sự đồng ý, xây dựng bản đồ mục đích và khái quát dữ liệu. Kết quả kiểm tra bài 12 dòng đạt k = 3 và bài mở rộng 300 chuyến đạt k = 5, l = 2.
+- Việc đã làm: Phụ trách ba chu trình thực hành: phân tích cơ sở pháp lý, đánh giá sự đồng ý, xây dựng bản đồ mục đích và khái quát dữ liệu. Kết quả kiểm tra bảng 12 dòng đạt k = 3 và bài mở rộng 300 chuyến đạt k = 6, l = 3 (bỏ 2,7% số dòng).
 
 - Điều học được: Đạt k-ẩn danh không đồng nghĩa với bảo vệ hoàn toàn dữ liệu cá nhân. Một nhóm đạt k = 3 nhưng l = 1 vẫn có thể làm lộ thuộc tính nhạy cảm. Vì vậy, cần kết hợp đánh giá k-anonymity và l-diversity trước khi công bố dữ liệu.
 

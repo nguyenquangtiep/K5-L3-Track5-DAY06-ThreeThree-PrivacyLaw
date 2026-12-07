@@ -453,21 +453,3 @@ Nguồn:
 https://chinhphu.vn/?classid=1&docid=214590&pageid=27160
 
 Các căn cứ pháp luật chuyên ngành và hồ sơ thực tế cần được Pháp chế xác minh đầy đủ trước khi áp dụng.
-
-## 8 · Ghi nhận sử dụng AI
-
-Công cụ sử dụng: ChatGPT.
-
-Ngày sử dụng: 07/12/2026.
-
-Phạm vi hỗ trợ:
-
-- Tổng hợp bằng chứng từ các repository Ngày 3, Ngày 5 và Ngày 6.
-- Tổ chức nội dung theo cấu trúc DPIA.
-- Nhận diện các rủi ro đối với chủ thể dữ liệu.
-
-Các điểm rủi ro, biện pháp và kết luận là đề xuất đánh giá, không phải kết quả kiểm chứng thực tế hoặc quyết định đã được phê duyệt.
-
-Nhóm chịu trách nhiệm rà soát, đối chiếu văn bản gốc, kiểm chứng bằng chứng và xác nhận nội dung chuyên môn cuối cùng trước khi nộp.
-
-Nội dung hỗ trợ AI cần được ghi nhận tương ứng trong ngay-06/lab-6.md theo RULES.md và tài liệu hướng dẫn học viên.

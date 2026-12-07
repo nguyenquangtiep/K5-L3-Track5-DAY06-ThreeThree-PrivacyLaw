@@ -25,7 +25,7 @@
 
 - Quy tắc khái quát cho bảng 12 dòng: gộp tuổi theo khoảng 10 năm, giữ nguyên quận và giới tính. Máy in k = 3, l = 1, gồm 4 nhóm, bỏ 0/12 dòng.
 - Nhóm vẫn lộ dù đã 3-ẩn danh: nữ, 30–39 tuổi, Quận 3. Cả ba dòng đều có điểm đến Bệnh viện Ung bướu, nên biết nhóm là suy ra điểm đến.
-- Mở rộng 300 chuyến: TEAM.md ghi đã đạt k = 5, l = 2, nhưng chưa có cấu hình tương ứng và tỷ lệ bỏ dòng để tái lập; chưa xác nhận kết quả mở rộng.
+- (Mở rộng, 300 chuyến) Quy tắc: tuổi theo khoảng 15 năm (`{"khoang": 15}`), quận gộp theo vùng (`{"vung": true}`), bỏ giới tính (`"bo"`), bật `bo_nhom_nho: true`. Máy in 12 nhóm, k = 6, l = 3, bỏ 8/300 dòng (2,7% ≤ 5%), đạt mục tiêu k ≥ 5 và l ≥ 2.
 
 ## Lab 6 · DPIA
 

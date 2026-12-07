@@ -1,6 +1,6 @@
 he_thong,muc_dich,co_so,giu_theo_luat,can_cu_giu
 app_dat_xe,DICH_VU,THOA_THUAN,khong,
-crm_cskh,CSKH;TIEP_THI,THOA_THUAN,khong,
+crm_cskh,CSKH,THOA_THUAN,khong,
 cong_cu_sms,TIEP_THI,DONG_Y,khong,
 kho_phan_tich,PHAN_TICH;TIEP_THI;HUAN_LUYEN,DONG_Y,khong,
 danh_sach_quang_cao,TIEP_THI,DONG_Y,khong,
